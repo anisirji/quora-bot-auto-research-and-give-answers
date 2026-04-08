@@ -1,0 +1,6 @@
+.env
+.browser_profiles/
+__pycache__/
+*.pyc
+debug_*.png
+dashboard.html

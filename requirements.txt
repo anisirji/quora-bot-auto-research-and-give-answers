@@ -1,0 +1,9 @@
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+openai>=1.0
+google-search-results>=2.4
+typer[all]>=0.9
+rich>=13.0
+playwright>=1.40
+streamlit>=1.30
